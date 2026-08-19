@@ -1,0 +1,85 @@
+export const driverStats = {
+  assignedVehicle: "Truck #04 (EV Heavy Utility)",
+  driverName: "David Miller",
+  routeDistanceKm: "24.6 km",
+  estTimeRemaining: "1h 45m",
+  completedPickups: 5,
+  pendingPickups: 3,
+  truckCapacityLoad: 78,
+  fuelBatteryLevel: 84,
+};
+
+export const routeStops = [
+  {
+    stopOrder: 1,
+    binId: "BIN-107",
+    location: "Downtown Shopping Street",
+    fillLevel: 95,
+    urgency: "High",
+    status: "Pending",
+    estArrival: "14:45",
+  },
+  {
+    stopOrder: 2,
+    binId: "BIN-101",
+    location: "Central Market - Zone A",
+    fillLevel: 92,
+    urgency: "High",
+    status: "Pending",
+    estArrival: "15:05",
+  },
+  {
+    stopOrder: 3,
+    binId: "BIN-104",
+    location: "Industrial Estate Depot",
+    fillLevel: 89,
+    urgency: "Medium",
+    status: "Pending",
+    estArrival: "15:30",
+  },
+  {
+    stopOrder: 4,
+    binId: "BIN-102",
+    location: "Tech Park Gateway - Zone B",
+    fillLevel: 84,
+    urgency: "Medium",
+    status: "Completed",
+    estArrival: "13:10",
+  },
+  {
+    stopOrder: 5,
+    binId: "BIN-105",
+    location: "City Hospital Back Entrance",
+    fillLevel: 30,
+    urgency: "Low",
+    status: "Completed",
+    estArrival: "12:30",
+  },
+];
+
+export const collectionHistory = [
+  {
+    id: "LOG-881",
+    date: "Today, 13:10",
+    binId: "BIN-102",
+    location: "Tech Park Gateway",
+    weightKg: 340,
+    status: "Successful",
+  },
+  {
+    id: "LOG-880",
+    date: "Today, 12:30",
+    binId: "BIN-105",
+    location: "City Hospital",
+    weightKg: 120,
+    status: "Successful",
+  },
+  {
+    id: "LOG-879",
+    date: "Yesterday, 16:45",
+    binId: "BIN-103",
+    location: "Metro Station North",
+    weightKg: 290,
+    status: "Successful",
+  },
+];
