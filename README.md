@@ -67,7 +67,6 @@ The **Smart Waste Management System** is an end-to-end intelligent ecosystem des
 - **Fine-Tuning & Customization**: Pre-trained on massive multi-modal image-text datasets and subsequently **fine-tuned on specialized waste & recycling datasets** to classify:
   - **Plastics**: PET (bottles), HDPE (containers/jugs), LDPE, PP
   - **Metals**: Aluminum cans, Tin, Scrap metal
-  - **Glass**: Clear, Amber, and Green glass bottles/jars
   - **Paper & Cardboard**: Corrugated boxes, Mixed paper
   - **Organic / Compostable**: Food waste, Agricultural biomass
 - **Pipeline**: Image Feed ➔ Feature Embedding ➔ ViT-B/16 Classifier ➔ Material Category + Confidence ➔ Serial Trigger to Arduino.
