@@ -281,8 +281,8 @@ python clasiffication.py
 | **Serial Communication Bridge** | ✅ Complete | PySerial string dispatcher with auto-fallback to simulation mode when unplugged |
 | **Arduino Servo Sorting Flap** | ✅ Complete | 4-angle deflector positioning with smooth degree stepping & drop delay |
 | **Interactive Telemetry Dashboards**| ✅ Complete | Recharts-powered composition analysis, throughput metrics, and bin status heatmaps |
-| **Optimized Driver Route Planning**| ✅ Complete | Priority-queued shortest path collection sequence for bins >80% capacity |
 | **MQTT / WebSocket Live Streaming**| 🔄 In Progress| Upgrading simulated UI feeds to direct WebSocket telemetry broadcast |
 | **Hardware GPS Fleet Tracking** | 🔄 Planned | Live GPS driver location plotting onto interactive map views |
+| **Optimized Driver Route Planning**| 🔄 Planned | Priority-queued shortest path collection sequence for bins >80% capacity |
 
 ---
