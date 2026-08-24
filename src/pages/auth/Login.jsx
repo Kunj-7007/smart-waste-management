@@ -123,7 +123,7 @@ const Login = () => {
               </p>
             </div>
 
-            {/* DEMO CREDENTIALS BOX */}
+            DEMO CREDENTIALS BOX
             <div className="mb-6 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-4">
               <div className="flex items-center gap-2 text-xs font-bold text-emerald-900 mb-2">
                 <KeyRound size={16} className="text-emerald-700" />

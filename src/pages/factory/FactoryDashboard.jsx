@@ -15,7 +15,7 @@ const FactoryDashboard = () => {
         subtitle="IoT-enabled smart waste sorting line & optical AI classification plant"
       />
 
-      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 mb-8">
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-2 mb-8">
         <StatCard
           title="Processed Today"
           value={`${factoryStats.processedTodayKg.toLocaleString()} kg`}
@@ -29,18 +29,6 @@ const FactoryDashboard = () => {
           change="Optimal"
           trend="up"
           icon={Cpu}
-        />
-        <StatCard
-          title="Conveyor Belt Speed"
-          value={`${factoryStats.conveyorSpeedRpm} RPM`}
-          icon={Gauge}
-        />
-        <StatCard
-          title="Purity Index Score"
-          value={factoryStats.purityScore}
-          change="+0.8%"
-          trend="up"
-          icon={ShieldCheck}
         />
       </div>
 

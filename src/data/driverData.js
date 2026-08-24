@@ -18,6 +18,8 @@ export const routeStops = [
     urgency: "High",
     status: "Pending",
     estArrival: "14:45",
+    lat: 12.9730,
+    lng: 77.5980,
   },
   {
     stopOrder: 2,
@@ -27,6 +29,8 @@ export const routeStops = [
     urgency: "High",
     status: "Pending",
     estArrival: "15:05",
+    lat: 12.9716,
+    lng: 77.5946,
   },
   {
     stopOrder: 3,
@@ -36,6 +40,8 @@ export const routeStops = [
     urgency: "Medium",
     status: "Pending",
     estArrival: "15:30",
+    lat: 12.9600,
+    lng: 77.5800,
   },
   {
     stopOrder: 4,
@@ -45,6 +51,8 @@ export const routeStops = [
     urgency: "Medium",
     status: "Completed",
     estArrival: "13:10",
+    lat: 12.9750,
+    lng: 77.6010,
   },
   {
     stopOrder: 5,
@@ -54,6 +62,8 @@ export const routeStops = [
     urgency: "Low",
     status: "Completed",
     estArrival: "12:30",
+    lat: 12.9680,
+    lng: 77.6100,
   },
 ];
 

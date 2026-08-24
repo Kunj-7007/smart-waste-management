@@ -5,7 +5,7 @@ import CollectionChart from "../../components/charts/CollectionChart";
 import BinCard from "../../components/cards/BinCard";
 import { driverStats } from "../../data/driverData";
 import { binsData } from "../../data/binData";
-import { Truck, Navigation, CheckCircle2, Battery, AlertTriangle } from "lucide-react";
+import { Truck, Navigation, CheckCircle2, AlertTriangle } from "lucide-react";
 import { useState } from "react";
 
 const DriverDashboard = () => {
@@ -25,7 +25,7 @@ const DriverDashboard = () => {
         subtitle={`Welcome back, ${driverStats.driverName} • ${driverStats.assignedVehicle}`}
       />
 
-      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 mb-8">
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-3 mb-8">
         <StatCard
           title="Assigned Route Distance"
           value={driverStats.routeDistanceKm}
@@ -46,11 +46,6 @@ const DriverDashboard = () => {
           change="On Schedule"
           trend="up"
           icon={CheckCircle2}
-        />
-        <StatCard
-          title="Truck Battery Status"
-          value={`${driverStats.fuelBatteryLevel}%`}
-          icon={Battery}
         />
       </div>
 

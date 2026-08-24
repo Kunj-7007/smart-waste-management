@@ -20,16 +20,37 @@ const ClassificationChart = () => {
               data={materialDistribution}
               cx="50%"
               cy="50%"
-              innerRadius={60}
+              innerRadius={55}
               outerRadius={85}
               paddingAngle={4}
               dataKey="value"
+              label={({ cx, cy, midAngle, innerRadius, outerRadius, value }) => {
+                const radius = innerRadius + (outerRadius - innerRadius) * 0.5;
+                const RADIAN = Math.PI / 180;
+                const x = cx + radius * Math.cos(-midAngle * RADIAN);
+                const y = cy + radius * Math.sin(-midAngle * RADIAN);
+
+                return (
+                  <text
+                    x={x}
+                    y={y}
+                    fill="#ffffff"
+                    textAnchor="middle"
+                    dominantBaseline="central"
+                    className="text-xs font-bold"
+                  >
+                    {`${value}%`}
+                  </text>
+                );
+              }}
+              labelLine={false}
             >
               {materialDistribution.map((entry, index) => (
                 <Cell key={`cell-${index}`} fill={entry.color} />
               ))}
             </Pie>
             <Tooltip
+              formatter={(value) => [`${value}%`, "Share"]}
               contentStyle={{
                 backgroundColor: "#ffffff",
                 borderRadius: "12px",
@@ -41,9 +62,9 @@ const ClassificationChart = () => {
               verticalAlign="bottom"
               height={36}
               iconType="circle"
-              formatter={(value) => (
-                <span className="text-xs font-medium text-gray-600 mr-2">
-                  {value}
+              formatter={(value, entry) => (
+                <span className="text-xs font-semibold text-gray-700 mr-2">
+                  {value} ({entry.payload.value}%)
                 </span>
               )}
             />

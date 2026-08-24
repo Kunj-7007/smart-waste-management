@@ -1,8 +1,8 @@
 import DashboardLayout from "../../components/layout/DashboardLayout";
 import PageHeader from "../../components/common/PageHeader";
 import ClassificationChart from "../../components/charts/ClassificationChart";
-import StatCard from "../../components/common/StatCard";
-import { FileText, Wrench, Package, ShieldCheck, PieChart, BarChart3 } from "lucide-react";
+import SortingTrendChart from "../../components/charts/SortingTrendChart";
+import { FileText, Wrench, Package } from "lucide-react";
 
 const WasteAnalysis = () => {
   return (
@@ -12,11 +12,7 @@ const WasteAnalysis = () => {
         subtitle="Tri-stream composition analysis (Paper • Metal • Plastic)"
       />
 
-      <div className="grid grid-cols-1 gap-5 sm:grid-cols-3 mb-8">
-        <StatCard title="Overall Purity Index" value="98.4%" change="+1.2%" trend="up" icon={ShieldCheck} />
-        <StatCard title="Recyclable Yield" value="94.6%" change="+2.8%" trend="up" icon={PieChart} />
-        <StatCard title="Sorting Contamination Rate" value="1.6%" change="-0.4%" trend="up" icon={BarChart3} />
-      </div>
+      <SortingTrendChart />
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <ClassificationChart />
